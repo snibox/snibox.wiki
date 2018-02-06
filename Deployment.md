@@ -1,0 +1,1 @@
+The fastest ways to deploy Snibox are Docker or Heroku. Deployment instructions for various platforms available at deployment guide.
