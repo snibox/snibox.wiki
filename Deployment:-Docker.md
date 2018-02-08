@@ -18,7 +18,7 @@ Setup services:
 ./bin/docker/setup
 ```
 
-Launch project at `localhost`:
+Launch project at `localhost:80`:
 ```
 ./bin/docker/start
 ```
