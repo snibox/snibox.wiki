@@ -1,31 +1,36 @@
 # Setup dev environment using Docker
 
-Build development image:
+Pull service images:
 ```
-docker-compose -f docker-compose.yml -f docker-compose.development.yml build
-```
-
-Create database:
-```
-docker-compose -f docker-compose.yml -f docker-compose.development.yml run backend db:create
+docker-compose pull
 ```
 
-Run migrations:
+Copy .env file:
 ```
-docker-compose -f docker-compose.yml -f docker-compose.development.yml run backend db:migrate
-```
-
-Launch application at [http://localhost:3000](http://localhost:3000):
-```
-docker-compose -f docker-compose.yml -f docker-compose.development.yml up 
+cp .env.production.sample .env
 ```
 
-To launch webpack-dev-server:
+Generate you personal secret key:
 ```
-docker-compose -f docker-compose.yml -f docker-compose.development.yml exec backend ./bin/webpack-dev-server 
-``` 
+./bin/docker/secret
+```
 
-To build production image:
+Setup services:
 ```
-docker build --build-arg rails_env=production -t <your-repository:tag> .
+./bin/docker/setup
+```
+
+Launch project at `localhost`:
+```
+./bin/docker/start
+```
+
+To stop project:
+```
+./bin/docker/stop
+```
+
+To restart project:
+```
+./bin/docker/start
 ```
