@@ -1,11 +1,6 @@
-Pull service images:
+Setup services:
 ```
-docker-compose pull
-```
-
-Copy .env file:
-```
-cp .env.production.sample .env
+./bin/docker/setup
 ```
 
 Generate your personal secret key:
@@ -13,10 +8,7 @@ Generate your personal secret key:
 ./bin/docker/secret
 ```
 
-Setup services:
-```
-./bin/docker/setup
-```
+Set generated key to .env.
 
 Launch project at `localhost:80`:
 ```
