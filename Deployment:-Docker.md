@@ -1,5 +1,3 @@
-# Setup dev environment using Docker
-
 Pull service images:
 ```
 docker-compose pull
