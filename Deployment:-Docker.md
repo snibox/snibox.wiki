@@ -8,7 +8,7 @@ Copy .env file:
 cp .env.production.sample .env
 ```
 
-Generate you personal secret key:
+Generate your personal secret key:
 ```
 ./bin/docker/secret
 ```
