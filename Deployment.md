@@ -4,4 +4,4 @@
 * [Ubuntu](https://github.com/snibox/snibox/wiki/Deployment:-Ubuntu)
 
 ## Emails
-To setup production emails: [setup production emails](https://github.com/snibox/snibox/wiki/Deployment:-emails).
+To setup production emails for 'reset password' feature: [setup production emails](https://github.com/snibox/snibox/wiki/Deployment:-emails).
