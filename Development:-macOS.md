@@ -47,12 +47,8 @@ Launch development server
 ```
 ./bin/rails s
 ```
-
-Visit http://localhost:3000/ to see the project.
-
 To launch webpack-dev-sever:
 ```
 ./bin/webpack-dev-server
 ```
-
-To setup development emails for 'reset password' feature: [setup development emails](https://github.com/vavgustov/snibox/blob/master/docs/development/dev_emails.md).
+Visit http://localhost:3000/ to see the project.
