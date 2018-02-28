@@ -2,5 +2,6 @@
   * Docker
   * macOS
   * Ubuntu
+  * [Vagrant](https://github.com/snibox/snibox/wiki/Deployment:-Vagrant)
 * [Deployment](https://github.com/snibox/snibox/wiki/Deployment)
   * [Docker](https://github.com/snibox/snibox/wiki/Deployment:-Docker)
