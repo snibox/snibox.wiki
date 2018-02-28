@@ -35,13 +35,9 @@ Compile frontend packs:
 ```
 ./bin/webpack
 ```
-Create database: 
+Setup database: 
 ``` 
-./bin/rake db:create
-```
-Run database migrations:
-``` 
-./bin/rake db:migrate
+./bin/rake db:setup
 ```
 Launch development server
 ```
