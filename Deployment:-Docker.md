@@ -1,3 +1,8 @@
+Clone repository:
+```
+git clone git@github.com:snibox/snibox.git
+```
+
 Setup services:
 ```
 ./bin/docker/setup
