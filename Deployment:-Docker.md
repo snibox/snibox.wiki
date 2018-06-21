@@ -31,5 +31,5 @@ To stop project:
 
 To restart project:
 ```
-./bin/docker/start
+./bin/docker/restart
 ```
