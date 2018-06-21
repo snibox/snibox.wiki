@@ -1,6 +1,6 @@
 Clone repository:
 ```
-git clone git@github.com:snibox/snibox.git
+git clone https://github.com/snibox/snibox.git
 ```
 
 Setup services:
