@@ -5,12 +5,12 @@ git clone https://github.com/snibox/snibox.git
 
 Setup services:
 ```
-./bin/docker/setup
+./bin/docker/setup.sh
 ```
 
 Generate your personal secret key:
 ```
-./bin/docker/secret
+./bin/docker/secret.sh
 ```
 
 Set generated key to .env. You should have something like this at the top of the file:
@@ -21,15 +21,15 @@ SECRET_KEY_BASE=2be8c81574c946cd9e0a0c5022dc27291908853946aeb2ee45e327b4ac218922
 
 Launch [Snibox](https://github.com/snibox/snibox) at 8000 port:
 ```
-./bin/docker/start
+./bin/docker/start.sh
 ```
 
 To stop project:
 ```
-./bin/docker/stop
+./bin/docker/stop.sh
 ```
 
 To restart project:
 ```
-./bin/docker/restart
+./bin/docker/restart.sh
 ```
