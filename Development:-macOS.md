@@ -15,13 +15,13 @@ Go to project root directory:
 ```
 cd <path_to_project>
 ```
-Set ruby local version to 2.5.0 if you have other global version:
+Set ruby local version to 2.5.1 if you have other global version:
 ```
-rbenv local 2.5.0
+rbenv local 2.5.1
 ```
-or if you want 2.5.0 to be global:
+or if you want 2.5.1 to be global:
 ```
-rbenv global 2.5.0
+rbenv global 2.5.1
 ```
 Install dependencies:
 ```
