@@ -1,4 +1,4 @@
-## Note: this guide not ready yet. Stay tuned!
+### Note: this guide not ready yet. Stay tuned!
 
 Click the button below to start setup process:
 
