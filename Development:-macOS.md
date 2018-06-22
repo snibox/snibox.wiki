@@ -3,9 +3,9 @@ Install needed packages:
 ```
 brew install rbenv ruby-build postgresql yarn
 ```
-Install ruby 2.5.0:
+Install ruby 2.5.1:
 ```
-rbenv install 2.5.0
+rbenv install 2.5.1
 ```
 Install bundler:
 ```
