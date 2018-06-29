@@ -1,3 +1,5 @@
+> Note: this is optional. If you don't need 'reset password' feature you can ignore this guide.
+
 Snibox uses [Mailgun](https://www.mailgun.com/) to send emails on production. You need them just for 'reset password' feature.
 
 On Heroku you can install [mailgun:starter](https://elements.heroku.com/addons/mailgun) addon.
