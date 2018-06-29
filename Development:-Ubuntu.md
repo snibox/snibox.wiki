@@ -1,3 +1,8 @@
+Clone the repository:
+```
+git clone https://github.com/snibox/snibox.git
+```
+
 Add node.js:
 ```
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
