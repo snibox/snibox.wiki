@@ -63,7 +63,7 @@ yarn install --pure-lockfile
 ./bin/webpack
 ```
 
-14. Create postgres superuser user if you don't have one:
+14. Create postgres role if you don't have one:
 ```
 sudo -u postgres createuser --superuser <paste-your-username>
 ```
