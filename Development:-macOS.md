@@ -1,31 +1,26 @@
-Clone the repository:
-```
-git clone https://github.com/snibox/snibox.git
-```
+1. Install brew package manager [https://brew.sh/](https://brew.sh/).
 
-Install brew package manager [https://brew.sh/](https://brew.sh/).
-
-Install needed packages: 
+2. Install needed packages: 
 ```
 brew install rbenv ruby-build postgresql yarn
 ```
 
-Install ruby 2.5.1:
+3. Install ruby 2.5.1:
 ```
 rbenv install 2.5.1
 ```
 
-Install bundler:
+4. Clone the repository:
 ```
-gem install bundler
+git clone https://github.com/snibox/snibox.git
 ```
 
-Go to project root directory:
+5. Go to project root directory:
 ```
 cd <path_to_project>
 ```
 
-Set ruby local version to 2.5.1 if you have other global version:
+6. Set ruby local version to 2.5.1 if you have other global version:
 ```
 rbenv local 2.5.1
 ```
@@ -33,28 +28,40 @@ or if you want 2.5.1 to be global:
 ```
 rbenv global 2.5.1
 ```
-Install dependencies:
+
+7. Install bundler:
+```
+gem install bundler
+```
+
+8. Install dependencies:
 ```
 bundle install
 ```
-Install node packages:
+
+9. Install node packages:
 ```
 yarn install --pure-lockfile
 ```
-Compile frontend packs:
+
+10. Compile frontend packs:
 ```
 ./bin/webpack
 ```
-Setup database: 
+
+11. Setup database: 
 ``` 
 ./bin/rake db:setup
 ```
-Launch development server
+
+12. Launch development server:
 ```
 ./bin/rails s
 ```
+
 To launch webpack-dev-sever:
 ```
 ./bin/webpack-dev-server
 ```
+
 Visit http://localhost:3000/ to view the project!
