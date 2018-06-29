@@ -4,4 +4,10 @@
 * [Ubuntu](https://github.com/snibox/snibox/wiki/Deployment:-Ubuntu)
 
 #### Emails
-To setup production emails for 'reset password' feature: [setup production emails](https://github.com/snibox/snibox/wiki/Deployment:-emails).
+Snibox uses [Mailgun](https://www.mailgun.com/) to send emails on production. You need them just for 'reset password' feature.
+
+On Heroku you can install [mailgun:starter](https://elements.heroku.com/addons/mailgun) addon.
+
+Otherwise follow steps below to setup them:
+* Create account on [Mailgun](https://www.mailgun.com/) 
+* In `.env` file fill `MAILGUN_*` variables with your values
