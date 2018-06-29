@@ -1,1 +1,1 @@
-Snibox is personal private snippets repository and allow access just to first registered user. Out of the box you can't register more than one user.
+Snibox is a personal private snippets repository and allow access just to first registered user. Out of the box you can't register more than one user.
