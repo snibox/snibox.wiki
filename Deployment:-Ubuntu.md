@@ -1,6 +1,21 @@
 It's similar to [Ubuntu development guide](https://github.com/snibox/snibox/wiki/Development:-Ubuntu). 
 
-Just a few differences:
+Just a few additions before setup database:
+```
+cp .env.production.sample .env
+```
+
+Generate secret key:
+```
+rake secret
+```
+
+Insert into `.env` generated secret and adjust database credentials from .env file if needed.
+
+Then setup database:
+```
+./bin/rake db:setup
+```
 
 To precompile assets:
 ```
