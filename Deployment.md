@@ -9,5 +9,5 @@ Snibox uses [Mailgun](https://www.mailgun.com/) to send emails on production. Yo
 On Heroku you can install [mailgun:starter](https://elements.heroku.com/addons/mailgun) addon.
 
 Otherwise follow steps below to setup them:
-* Create account on [Mailgun](https://www.mailgun.com/) 
-* In `.env` file fill `MAILGUN_*` variables with your values
+* Create account on [Mailgun](https://www.mailgun.com/)
+* Fill `.env` file with `MAILGUN_*` variables from your account
