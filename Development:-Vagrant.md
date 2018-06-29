@@ -8,7 +8,7 @@ vagrant up
 vagrant ssh
 ```
 
-3. Go to project directory:
+3. Go to the project directory:
 ```
 cd /vagrant
 ```
