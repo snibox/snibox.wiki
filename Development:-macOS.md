@@ -48,4 +48,4 @@ To launch webpack-dev-sever:
 ```
 ./bin/webpack-dev-server
 ```
-Visit http://localhost:3000/ to see the project.
+Visit http://localhost:3000/ to view the project.
