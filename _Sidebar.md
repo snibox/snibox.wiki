@@ -1,3 +1,4 @@
+* [Home](https://github.com/snibox/snibox/wiki)
 * [Authentication](https://github.com/snibox/snibox/wiki/Authentication)
 * [Deployment](https://github.com/snibox/snibox/wiki/Deployment)
   * [Docker](https://github.com/snibox/snibox/wiki/Deployment:-Docker)
