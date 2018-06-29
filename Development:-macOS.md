@@ -1,4 +1,5 @@
 Install brew package manager [https://brew.sh/](https://brew.sh/).
+
 Install needed packages: 
 ```
 brew install rbenv ruby-build postgresql yarn
