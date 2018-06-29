@@ -9,18 +9,22 @@ Install needed packages:
 ```
 brew install rbenv ruby-build postgresql yarn
 ```
+
 Install ruby 2.5.1:
 ```
 rbenv install 2.5.1
 ```
+
 Install bundler:
 ```
 gem install bundler
 ```
+
 Go to project root directory:
 ```
 cd <path_to_project>
 ```
+
 Set ruby local version to 2.5.1 if you have other global version:
 ```
 rbenv local 2.5.1
@@ -53,4 +57,4 @@ To launch webpack-dev-sever:
 ```
 ./bin/webpack-dev-server
 ```
-Visit http://localhost:3000/ to view the project.
+Visit http://localhost:3000/ to view the project!
