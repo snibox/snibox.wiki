@@ -73,7 +73,7 @@ Launch development server:
 ./bin/rails s
 ```
 
-To launch webpack-dev-sever:
+To launch webpack-dev-server:
 ```
 ./bin/webpack-dev-server
 ```
