@@ -63,12 +63,17 @@ yarn install --pure-lockfile
 ./bin/webpack
 ```
 
-14. Setup database: 
+14. Create postgres superuser user if you don't have one:
+```
+sudo -u postgres createuser --superuser <paste-your-username>
+```
+
+15. Setup database:
 ``` 
 ./bin/rake db:setup
 ```
 
-15. Launch development server:
+16. Launch development server:
 ```
 ./bin/rails s
 ```
