@@ -1,4 +1,4 @@
-Clone repository:
+Clone the repository:
 ```
 git clone https://github.com/snibox/snibox.git
 ```
