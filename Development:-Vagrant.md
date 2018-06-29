@@ -1,20 +1,26 @@
-Launch virtual machine:
+1. Launch virtual machine:
 ```
 vagrant up
 ```
-SSH into the machine:
+
+2. SSH into the machine:
 ```
 vagrant ssh
 ```
-Project directory:
+
+3. Go to project directory:
 ```
 cd /vagrant
 ```
-Launch Rails server:
+
+4. Launch Rails server:
 ```
 ./bin/rails s
 ```
-Launch Webpack dev server:
+
+To launch Webpack dev server:
 ```
 ./bin/webpack-dev-server
 ```
+
+Visit http://localhost:3000/ to view the project!
