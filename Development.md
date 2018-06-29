@@ -7,9 +7,9 @@
 Snibox uses [Mailtrap](https://mailtrap.io/) to send development emails. You need them just for 'reset password' feature.
 
 Follow steps below to setup them:
-* Create account on [Mailtrap](https://mailtrap.io/). 
+* Create account on [Mailtrap](https://mailtrap.io/)
 * Copy `.env.development.sample` to `.env`: 
 ```
 cp .env.development.sample .env
 ```
-* Fill `.env` file with `MAILTRAP_*` variables from your account.
+* Fill `.env` file with `MAILTRAP_*` variables from your account
