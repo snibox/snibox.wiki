@@ -1,3 +1,8 @@
+Clone the repository:
+```
+git clone https://github.com/snibox/snibox.git
+```
+
 Install brew package manager [https://brew.sh/](https://brew.sh/).
 
 Install needed packages: 
