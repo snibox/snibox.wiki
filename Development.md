@@ -8,5 +8,8 @@ Snibox uses [Mailtrap](https://mailtrap.io/) to send development emails. You nee
 
 Follow steps below to setup them:
 * Create account on [Mailtrap](https://mailtrap.io/). 
-* Copy `.env.development.sample` to `.env.development`: `cp .env.development.sample .env.development`
+* Copy `.env.development.sample` to `.env`: 
+```
+cp .env.development.sample .env
+```
 * In `.env.development` file fill `MAILTRAP_*` variables with your values.
