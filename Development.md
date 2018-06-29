@@ -12,4 +12,4 @@ Follow steps below to setup them:
 ```
 cp .env.development.sample .env
 ```
-* In `.env.development` file fill `MAILTRAP_*` variables with your values.
+* Fill `.env` file with `MAILTRAP_*` variables from your account.
