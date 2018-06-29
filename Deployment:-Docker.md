@@ -24,12 +24,12 @@ SECRET_KEY_BASE=2be8c81574c946cd9e0a0c5022dc27291908853946aeb2ee45e327b4ac218922
 ./bin/docker/start
 ```
 
-To stop project:
+To stop the project:
 ```
 ./bin/docker/stop
 ```
 
-To restart project:
+To restart the project:
 ```
 ./bin/docker/restart
 ```
