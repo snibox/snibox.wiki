@@ -10,11 +10,11 @@ cp .env.production.sample .env
 rake secret
 ```
 
-3. Insert into `.env` generated secret and adjust database credentials from .env file if needed.
+3. Insert into `.env` file generated secret and adjust database credentials from .env file if needed.
 
 4. Then setup database:
 ```
-./bin/rake db:setup
+RAILS_ENV=production ./bin/rake db:setup
 ```
 
 5. To precompile assets:
