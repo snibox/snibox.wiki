@@ -13,12 +13,12 @@ git clone https://github.com/snibox/snibox.git
 ./bin/docker/start
 ```
 
-To stop:
+- to stop:
 ```
 ./bin/docker/stop
 ```
 
-To restart:
+- to restart:
 ```
 ./bin/docker/restart
 ```
