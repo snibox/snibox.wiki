@@ -13,14 +13,16 @@ git clone https://github.com/snibox/snibox.git
 ./bin/docker/start
 ```
 
-To stop the project:
+To stop:
 ```
 ./bin/docker/stop
 ```
 
-To restart the project:
+To restart:
 ```
 ./bin/docker/restart
 ```
 
 Visit http://localhost:8000/ to view the project!
+
+4. To update project just use steps 1 and 2.
