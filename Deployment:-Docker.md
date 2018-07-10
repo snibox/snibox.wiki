@@ -25,4 +25,10 @@ git clone https://github.com/snibox/snibox.git
 
 Visit http://localhost:8000/ to view the project!
 
-4. To update project just use steps 1 and 2.
+4. To update project:
+```
+git pull
+```
+```
+./bin/docker/setup
+```
