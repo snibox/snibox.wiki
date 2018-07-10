@@ -1,1 +1,1 @@
-Docker deployment instructions available at special repository [snibox-docker](https://github.com/snibox/snibox-docker).
+Docker deployment instructions available at special repository [snibox/snibox-docker](https://github.com/snibox/snibox-docker).
